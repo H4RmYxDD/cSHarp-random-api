@@ -1,0 +1,6 @@
+@apigyaki2_HostAddress = http://localhost:5005
+
+GET {{apigyaki2_HostAddress}}/getbevetel/B
+Accept: application/json
+
+###

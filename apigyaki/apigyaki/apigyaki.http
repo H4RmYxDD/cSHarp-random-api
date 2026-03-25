@@ -1,0 +1,37 @@
+@apigyaki_HostAddress = http://localhost:5298
+
+GET {{apigyaki_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{apigyaki_HostAddress}}/getall/
+Accept: application/json
+
+###
+
+GET {{apigyaki_HostAddress}}/get/2
+Accept: application/json
+
+###
+
+POST {{apigyaki_HostAddress}}/add
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "example candy",
+  "price": 499.99,
+  "stock": 12
+}
+
+###
+
+PUT {{apigyaki_HostAddress}}/update/
+Content-Type: application/json
+Accept: application/json
+
+###
+
+DELETE {{apigyaki_HostAddress}}/delete/1
+Accept: application/json

@@ -1,0 +1,15 @@
+@allatorvosos_HostAddress = http://localhost:5011
+
+GET {{allatorvosos_HostAddress}}/getall/
+Accept: application/json
+
+###
+
+GET {{allatorvosos_HostAddress}}/bevetel/0
+Accept: application/json
+
+###
+GET {{allatorvosos_HostAddress}}/gyakorisagok
+Accept: application/json
+
+###
