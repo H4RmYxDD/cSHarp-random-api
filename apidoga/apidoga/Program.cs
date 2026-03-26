@@ -3,6 +3,9 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+//teszt
+builder.Services.AddEndpointsApiExplorer();
+
 // Add services to the container.
 builder.Services.AddDbContext<FlowerShopDbContext>(options => options.UseSqlServer("Server=(localdb)\\mssqllocaldb;Database=viragbolt;Trusted_Connection=True;MultipleActiveResultSets=true")); 
 
@@ -37,3 +40,6 @@ app.MapGet("/most-sold", (FlowerShopDbContext dbContext) =>
 });
 
 app.Run();
+
+//meg teszt
+public partial class Program;
